@@ -1,0 +1,88 @@
+pc@Santana MINGW64 ~ (master)
+$ cd cli_challenge
+
+pc@Santana MINGW64 ~/cli_challenge (master)
+$ touch file1.txt
+
+pc@Santana MINGW64 ~/cli_challenge (master)
+$ touch file2.txt
+
+pc@Santana MINGW64 ~/cli_challenge (master)
+$ touch file3.txt
+
+pc@Santana MINGW64 ~/cli_challenge (master)
+$ ls
+file1.txt  file2.txt  file3.txt
+
+pc@Santana MINGW64 ~/cli_challenge (master)
+$ mkdir backup
+
+pc@Santana MINGW64 ~/cli_challenge (master)
+$ ls
+backup/  file1.txt  file2.txt  file3.txt
+
+pc@Santana MINGW64 ~/cli_challenge (master)
+$ cd backup
+
+pc@Santana MINGW64 ~/cli_challenge/backup (master)
+$ pwd
+/c/Users/pc/cli_challenge/backup
+
+pc@Santana MINGW64 ~/cli_challenge/backup (master)
+$ cd ..
+
+pc@Santana MINGW64 ~/cli_challenge (master)
+$ mv file1.txt /c/Users/pc/cli_challenge/backup
+
+pc@Santana MINGW64 ~/cli_challenge (master)
+$ cd backup
+
+pc@Santana MINGW64 ~/cli_challenge/backup (master)
+$ ls
+file1.txt
+
+pc@Santana MINGW64 ~/cli_challenge/backup (master)
+$ cd ..
+
+pc@Santana MINGW64 ~/cli_challenge (master)
+$ mv file2.txt renamed_file.txt
+
+pc@Santana MINGW64 ~/cli_challenge (master)
+$ ls
+backup/  file3.txt  renamed_file.txt
+
+pc@Santana MINGW64 ~/cli_challenge (master)
+$ cp renamed_file.txt /c/Users/pc/cli_challenge/backup
+
+pc@Santana MINGW64 ~/cli_challenge (master)
+$ cd backup
+
+pc@Santana MINGW64 ~/cli_challenge/backup (master)
+$ ls
+file1.txt  renamed_file.txt
+
+pc@Santana MINGW64 ~/cli_challenge/backup (master)
+$ cd ..
+
+pc@Santana MINGW64 ~/cli_challenge (master)
+$ rm file3.txt
+
+pc@Santana MINGW64 ~/cli_challenge (master)
+$ ls
+backup/  renamed_file.txt
+
+pc@Santana MINGW64 ~/cli_challenge (master)
+$ rm -r backup
+
+pc@Santana MINGW64 ~/cli_challenge (master)
+$ ls
+renamed_file.txt
+
+pc@Santana MINGW64 ~/cli_challenge (master)
+$ cd ..
+
+pc@Santana MINGW64 ~ (master)
+$ rm -r cli_challenge
+
+pc@Santana MINGW64 ~ (master)
+$
